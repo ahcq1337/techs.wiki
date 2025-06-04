@@ -54,5 +54,5 @@ Dans la partie **App Verification**, vous devriez avoir tout de vert sauf 1 lign
 > https://github.com/ahcq1337  
 > P.
 
-> [!CAUTION]
+> [!WARNING]
 > Je n'ai pas testé cette tech
